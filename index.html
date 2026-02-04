@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Akkaaa🥰😘🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffb6c1, #ffe4e1);
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ff1493;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #d63384;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: white;
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #444;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      color: #ff1493;
+      font-weight: bold;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 10px;
+      background: #ff1493;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #d63384;
+      transform: scale(1.05);
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 1.3rem;
+      color: #d63384;
+      display: none;
+      font-weight: bold;
+    }
+
+    .footer {
+      margin-top: 50px;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 25px;
+      animation: floatUp 5s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎂 Happy Birthday Akkaaaa🎉</h1>
+    <h2>✨ Cheers to 26 Amazing Years ✨</h2>
+
+    <div class="card">
+      <p>
+        Dear <span class="highlight">Akkaaa🥰😘</span>, 💖 <br><br>
+        Today is not just your birthday, it's a celebration of how special you are.
+        You are truly one of the most <span class="highlight">beautiful</span> and kind-hearted people.
+        Your smile makes everything brighter, and your presence makes me feel comfortable and happy.
+        <br><br>
+        At <span class="highlight">26</span>, you are glowing with confidence, grace, and beauty.
+        <br><br>
+        May your life always be filled with happiness, love, success, and endless blessings.
+        You deserve the best things in the world because you are truly precious. 🌸
+      </p>
+
+      <button onclick="showMessage()">Click for a Surprise 🎁</button>
+
+      <div class="message" id="surpriseMessage">
+        🎉 Akkaa, you are not just my sister… you are my biggest blessing ❤️✨
+      </div>
+    </div>
+
+    <div class="footer">
+      Made with ❤️ for Shineee Akkaaa <br>
+      From your loving brother 🌟
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("surpriseMessage").style.display = "block";
+    }
+
+    // Floating hearts effect
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+
+    setInterval(createHeart, 400);
+  </script>
+
+</body>
+</html>
